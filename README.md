@@ -25,7 +25,7 @@
 ### 1. リポジトリをクローン
 
 ```bash
-git clone https://github.com/KurouzuSetsuna/photoReview.git
+git clone https://github.com/AramasaAsh/photoReview.git
 cd photoReview
 ```
 
@@ -99,7 +99,7 @@ pip install Pillow
 
 出力先: `exhibitions/exhibition-layout-20260618.md`
 
-**注意:** 入力ファイルは [exhibitionDisplaySimulator](https://github.com/KurouzuSetsuna/exhibitionDisplaySimulator) からエクスポートしたJSON形式である必要があります。
+**注意:** 入力ファイルは [exhibitionDisplaySimulator](https://github.com/AramasaAsh/gallery-sim-1) からエクスポートしたJSON形式である必要があります。
 
 ### 出力例 / Example Output
 

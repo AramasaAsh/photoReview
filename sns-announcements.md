@@ -15,7 +15,7 @@ Claude Codeで動くAI写真レビューシステム
 
 ⚠️ 注意：人物写真（特にモデル撮影など）はAIに送信されます。肖像権・プライバシーに配慮してご利用ください
 
-https://github.com/KurouzuSetsuna/photoReview
+https://github.com/AramasaAsh/photoReview
 
 #ClaudeCode #写真 #AI #Photography
 ```
@@ -31,7 +31,7 @@ RAWファイルにも対応🎨
 ⚠️ モデル撮影などの人物写真は、AIに送信されるため肖像権に注意してください
 
 MIT License / オープンソース
-https://github.com/KurouzuSetsuna/photoReview
+https://github.com/AramasaAsh/photoReview
 
 #写真 #Photography #AI
 ```
@@ -46,7 +46,7 @@ Claude Codeで `/photo-review 写真.jpg` するだけ
 
 ⚠️ 人物写真は肖像権に注意
 
-https://github.com/KurouzuSetsuna/photoReview
+https://github.com/AramasaAsh/photoReview
 
 #ClaudeCode #写真 #AI
 ```
@@ -62,7 +62,7 @@ https://github.com/KurouzuSetsuna/photoReview
 
 Claude Codeで動作するAI写真分析ツール「**Photo Review System**」v1.0.0を、MITライセンスでオープンソース公開しました。
 
-https://github.com/KurouzuSetsuna/photoReview
+https://github.com/AramasaAsh/photoReview
 
 ---
 
@@ -124,7 +124,7 @@ Claude Code（Anthropicの公式CLI）のカスタムコマンドとして動作
 ### 1. リポジトリをクローン
 
 ```bash
-git clone https://github.com/KurouzuSetsuna/photoReview.git
+git clone https://github.com/AramasaAsh/photoReview.git
 cd photoReview
 ```
 
@@ -214,12 +214,12 @@ AIによる評価は完璧ではありませんが、「自分では気づかな
 
 ぜひ使ってみて、フィードバックをいただけると嬉しいです。
 
-GitHub: https://github.com/KurouzuSetsuna/photoReview
+GitHub: https://github.com/AramasaAsh/photoReview
 
 ---
 
 *Built with [Claude Code](https://claude.ai/code)*
-*Developed by [@KurouzuSetsuna](https://github.com/KurouzuSetsuna)*
+*Developed by [@AramasaAsh](https://github.com/AramasaAsh)*
 ```
 
 ---
@@ -240,7 +240,7 @@ RAW含む13フォーマット対応🎨
 ⚠️ 注意：人物写真（特にモデル撮影）は肖像権に配慮してご利用ください
 
 詳細はプロフィールのGitHubリンクから
-https://github.com/KurouzuSetsuna/photoReview
+https://github.com/AramasaAsh/photoReview
 
 #photography #写真 #AI #opensource #claudecode #写真好きな人と繋がりたい #カメラ好きな人と繋がりたい
 ```

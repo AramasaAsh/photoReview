@@ -53,7 +53,7 @@ This is the first public release of Photo Review System, an AI-powered photo ana
 
 ```bash
 # Clone the repository
-git clone https://github.com/KurouzuSetsuna/photoReview.git
+git clone https://github.com/AramasaAsh/photoReview.git
 cd photoReview
 
 # Open with Claude Code
@@ -95,7 +95,7 @@ MIT License — See [LICENSE](LICENSE)
 ## 🙏 Credits
 
 Built with [Claude Code](https://claude.ai/code) by Anthropic
-Developed by [@KurouzuSetsuna](https://github.com/KurouzuSetsuna)
+Developed by [@AramasaAsh](https://github.com/AramasaAsh)
 
 ---
 
